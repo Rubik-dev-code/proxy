@@ -12,7 +12,10 @@
     .btn { display: block; width: 100%; padding: 14px; margin: 12px 0; border: none; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; transition: transform 0.2s, background 0.2s; text-decoration: none; box-sizing: border-box; }
     .primary { background: #238636; color: #fff; }
     .primary:hover { background: #2ea043; transform: translateY(-1px); }
-    .secondary { back  </style>
+    .secondary { background: #21262d; color: #58a6ff; border: 1px solid #30363d; }
+    .secondary:hover { background: #30363d; color: #79c0ff; }
+    .footer { margin-top: 20px; font-size: 11px; color: #484f58; }
+  </style>
 </head>
 <body>
 
@@ -28,17 +31,3 @@
     
     <div class="footer">Hosted securely on distributed nodes. Target settings: _top isolation.</div>
   </div>
-
-  <script>
-    // Automatically handles and routes your URL out of the frame loop safely
-    const proxyGateways = [
-      "https://googleusercontent.com",
-      "https://allorigins.win"
-    ];
-    
-    document.getElementById('proxyBtn').href = proxyGateways[0];
-    document.getElementById('altBtn').href = proxyGateways[1];
-  </script>
-
-</body>
-</html>
